@@ -1,0 +1,167 @@
+.c-btn {
+  background-color: #702DF6;
+  border: none;
+  color: white;
+}
+
+.c-border {
+  border: 1px solid white;
+  padding: 3px;
+  width: 23%;
+  padding-left: 10px;
+  padding-right: 10px;
+  position: relative;
+  left: -120px;
+  opacity: 70%;
+}
+
+.full-div {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.navbar {
+  background-color: #702DF6;
+  color: white;
+}
+
+.search {
+  padding: 3px;
+  border: 1px solid white;
+  padding-left: 20px;
+  padding-right: 20px;
+  width: 300px;
+  opacity: 70%;
+}
+
+.i-search {
+  width: 100%;
+  height: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+a {
+  color: white;
+}
+
+.logo-img {
+  height: 200px;
+  width: 200px;
+}
+
+
+.body {
+  --bs-body-bg-rgb: 33, 37, 41;
+  /* Bootstrap dark background */
+  --bs-primary-rgb: 112, 44, 249;
+  /* Purple */
+  --bd-accent-rgb: 255, 193, 7;
+  /* Yellow accent */
+  --bd-violet-rgb: 111, 66, 193;
+  /* Violet */
+  --bd-pink-rgb: 214, 51, 132;
+  /* Pink */
+
+  min-height: 100vh;
+  background-color: rgb(var(--bs-body-bg-rgb));
+  background-image:
+    linear-gradient(180deg,
+      rgba(var(--bs-body-bg-rgb), 0.01),
+      rgba(var(--bs-body-bg-rgb), 1) 85%),
+    radial-gradient(ellipse at top left,
+      rgba(var(--bs-primary-rgb), 0.5),
+      transparent 50%),
+    radial-gradient(ellipse at top right,
+      rgba(var(--bd-accent-rgb), 0.5),
+      transparent 50%),
+    radial-gradient(ellipse at center right,
+      rgba(var(--bd-violet-rgb), 0.5),
+      transparent 50%),
+    radial-gradient(ellipse at center left,
+      rgba(var(--bd-pink-rgb), 0.5),
+      transparent 50%);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-blend-mode: screen;
+}
+
+.update-note {
+  margin-top: 50px;
+  width: fit-content;
+  background-color: gold;
+  padding: 5px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.update-note p {
+  padding: 0;
+  margin: 0;
+}
+
+.hero-div {}
+
+.hero-text {
+  font-size: 3.8rem;
+  font-weight: 650;
+  color: white;
+}
+
+@media (max-width : 700px) {
+  .hero-text {
+    font-size: 2.5rem;
+  }
+}
+
+.desc-div {
+  width: 75%;
+}
+
+.desc-text {
+  color: rgb(165, 165, 165);
+  font-size: 160%;
+  font-weight: 400px;
+}
+
+@media (max-width : 700px) {
+  .desc-text {
+    font-size: 100%;
+  }
+}
+
+.docs {
+  font-size: 85%;
+}
+
+.copy-text {}
+
+.copy-div {
+  background-color: white;
+  padding: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 10px;
+  height: 50px;
+}
+
+.docs {
+  background-color: rgb(6, 10, 248);
+  color: white;
+  height: 50px;
+  padding: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 10px;
+}
+
+@media (max-width : 1000px) {
+  .sm-row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+}
